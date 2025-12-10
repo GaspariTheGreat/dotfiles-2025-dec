@@ -1,0 +1,173 @@
+/* --- Global Styles --- */
+* {
+  font-family: 'SF Pro Text', 'Inter', 'Segoe UI, NotoSans Nerd Font', sans-serif;
+  font-size: 13px;
+  min-height: 0;
+  padding: 0;
+}
+
+/* --- Waybar Container --- */
+#waybar {
+  background: transparent;
+  color: #D8DEE9; /* light foreground */
+  margin: 0px;
+  font-weight: 500;
+}
+
+/* --- Left Modules --- */
+#workspaces,
+#custom-uptime,
+#cpu {
+  background-color: rgba(46, 52, 64, 0.85); /* Nordic bg */
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#workspaces {
+  padding: 2px;
+  margin-left: 7px;
+  margin-right: 5px;
+}
+
+#custom-uptime {
+  margin-right: 5px;
+}
+
+#custom-uptime:hover,
+#cpu:hover {
+  background-color: rgba(59, 66, 82, 0.9); /* hover */
+}
+
+#workspaces button {
+  color: #E5E9F0;
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  outline: none;
+}
+
+#workspaces button.active {
+  color: #88C0D0; /* nordic cyan-blue */
+  background-color: rgba(136, 192, 208, 0.15);
+  box-shadow: inset 0 0 0 1px rgba(136, 192, 208, 0.25);
+}
+
+#workspaces button:hover {
+  background: rgba(59, 66, 82, 0.9);
+  color: #D8DEE9;
+}
+
+/* --- Center Module (Clock) --- */
+#clock {
+  background-color: rgba(46, 52, 64, 0.85);
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(136, 192, 208, 0.25);
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  color: #88C0D0;
+}
+
+#clock:hover {
+  background-color: rgba(136, 192, 208, 0.1);
+}
+
+/* --- Pomodoro --- */
+#custom-pomodoro {
+  background-color: rgba(46, 52, 64, 0.85);
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  min-width: 0;
+  border: none;
+  outline: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  color: #A3BE8C; /* nordic green */
+  font-weight: 600;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+#custom-pomodoro:hover {
+  background-color: rgba(59, 66, 82, 0.9);
+  color: #D8DEE9;
+  outline: 1px solid rgba(216, 222, 233, 0.1);
+  outline-offset: -1px;
+}
+
+#custom-pomodoro.work,
+#custom-pomodoro.break {
+  color: #EBCB8B; /* nordic yellow */
+  background-color: rgba(235, 203, 139, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(235, 203, 139, 0.2);
+}
+
+/* --- Right Modules --- */
+#bluetooth,
+#pulseaudio,
+#backlight,
+#network,
+#custom-lock,
+#battery {
+  background-color: rgba(46, 52, 64, 0.85);
+  padding: 0.3rem 0.7rem;
+  margin: 5px 0px;
+  border-radius: 0;
+  box-shadow: none;
+  min-width: 0;
+  border: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#bluetooth:hover,
+#pulseaudio:hover,
+#backlight:hover,
+#network:hover,
+#custom-lock:hover,
+#battery:hover {
+  background-color: rgba(59, 66, 82, 0.9);
+}
+
+#bluetooth {
+  margin-left: 0px;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+#battery {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  margin-right: 7px;
+}
+
+/* --- Color Classes --- */
+.green  { color: #A3BE8C; }
+.yellow { color: #EBCB8B; }
+.orange { color: #D08770; }
+.red    { color: #BF616A; }
+.blue   { color: #88C0D0; }
+.purple { color: #B48EAD; }
+.aqua   { color: #8FBCBB; }
+.fg2    { color: #E5E9F0; }
+
+/* --- Tooltip Styles --- */
+tooltip {
+  background-color: rgba(46, 52, 64, 0.9);
+  color: #D8DEE9;
+  padding: 5px 12px;
+  margin: 5px 0px;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 222, 233, 0.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  font-size: 12px;
+}

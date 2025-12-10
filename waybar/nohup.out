@@ -1,0 +1,14 @@
+[2025-08-30 02:05:48.604] [info] Using configuration file /home/gaspari/.config/waybar/config
+[2025-08-30 02:05:48.605] [info] Unable to receive desktop appearance: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: No such interface “org.freedesktop.portal.Settings” on object at path /org/freedesktop/portal/desktop
+[2025-08-30 02:05:48.605] [info] Using CSS file /home/gaspari/.config/waybar/style.css
+[2025-08-30 02:05:48.609] [info] Hyprland IPC starting
+[2025-08-30 02:05:48.609] [info] Loading persistent workspaces from Hyprland workspace rules
+sh: line 1: /home/gaspari/.config/waybar/scripts/uptime.sh: No such file or directory
+[2025-08-30 02:05:48.613] [warning] Timezone: uk. std::chrono::tzdb: cannot locate zone: uk
+[2025-08-30 02:05:48.614] [warning] no bluetooth controller found
+[2025-08-30 02:05:48.615] [warning] module backlight: Disabling module "backlight", No backlight found
+[2025-08-30 02:05:48.615] [warning] No batteries.
+sh: line 1: waybar-module-pomodoro: command not found
+[2025-08-30 02:05:48.616] [error] pomodoro stopped unexpectedly, is it endless?
+[2025-08-30 02:05:48.755] [info] Bar configured (width: 2560, height: 40) for output: DP-1
+Gdk-Message: 02:06:18.210: Error reading events from display: Broken pipe
